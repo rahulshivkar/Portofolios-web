@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interior Designer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">ID</span>
+      <a href="#/home" class="title" data-link>Inspire Interiors</a>
+    </div>
+    <nav class="links">
+      <a href="#/home" data-link>Home</a>
+      <a href="#/portfolio" data-link>Portfolio</a>
+      <a href="#/add" class="btn btn-primary" data-link>Add Project</a>
+    </nav>
+    <div class="actions">
+      <button id="themeToggle" class="icon-btn" title="Toggle theme" aria-label="Toggle light/dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- Content will be rendered by app.js -->
+    <noscript>Please enable JavaScript to use this app.</noscript>
+  </main>
+
+  <footer class="footer">
+    <small>&copy; <span id="year"></span> Inspire Interiors</small>
+  </footer>
+
+  <script defer src="./app.js"></script>
+</body>
+</html>
